@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "id": "aination",
+  "id": "kriegderdimensionen",
   "version": "1.0.0",
   "name": "Krieg der Dimensionen",
-  "description": "AI Nation Mod",
+  "description": "Industrielle Revolution, 11 Planeten, KI-Begleiter, Mars-Aliens und Skulk-Welt.",
   "authors": ["chilycode"],
   "environment": "*",
   "entrypoints": {
     "main": [
-      "com.example.aination.AiNationMod"
+      "com.example.aination.SkulkWarLogic"
     ]
   },
   "depends": {
