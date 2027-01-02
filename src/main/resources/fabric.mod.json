@@ -1,14 +1,15 @@
 {
   "schemaVersion": 1,
   "id": "kriegderdimensionen",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Krieg der Dimensionen",
-  "description": "Industrielle Revolution, 11 Planeten, KI-Begleiter, Mars-Aliens und Skulk-Welt.",
+  "description": "Freie Welt-KI, alle 100 Tage neue echte Planeten (16x16 Mio. Blöcke), FPS-KI, Industrielle Revolution und Skulk-Welt.",
   "authors": ["chilycode"],
   "environment": "*",
   "entrypoints": {
     "main": [
-      "com.example.aination.SkulkWarLogic"
+      "com.example.aination.SkulkWarLogic",
+      "com.example.aination.PlanetFpsUpdate"
     ]
   },
   "depends": {
